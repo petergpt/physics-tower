@@ -38,3 +38,20 @@ for (const button of document.querySelectorAll('#result-metrics button')) {
   button.addEventListener('click', () => showMeasurement(button.dataset.key));
 }
 showMeasurement('loc');
+
+// Keep captions available even when the page is opened from disk.
+const films = document.querySelectorAll('video');
+for (const film of films) {
+  if (!film.textTracks.length) {
+    const track = document.createElement('track');
+    track.kind = 'captions';
+    track.srclang = 'en';
+    track.label = 'English';
+    const cues = film.parentElement.querySelector('script[type="text/vtt"]').textContent.trim();
+    track.src = 'data:text/vtt;charset=utf-8,' + encodeURIComponent(cues);
+    film.append(track);
+  }
+  film.addEventListener('play', () => {
+    for (const other of films) if (other !== film && !other.paused) other.pause();
+  });
+}

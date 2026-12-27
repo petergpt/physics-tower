@@ -1,4 +1,5 @@
 // Check the untimed collection and recompute scores without executing submissions.
+import {readmeResults} from './readme.mjs';
 import {derive} from "./derive.mjs";
 // Run with Node.js 22 or newer. No installation, network or browser is needed.
 import {readFileSync,readdirSync} from 'node:fs';
@@ -148,10 +149,15 @@ for(const r of main){
   if(r.harness==='Claude Code')assert.equal(r.phases.reduce((n,p)=>n+p.apiRetryEvents,0),time.apiRetryEvents);
 }
 assert.deepEqual(list('submissions').sort(),[...sources].sort());
+const results=readmeResults(main);
+const readme=get('README.md').toString('utf8');
+assert(readme.includes(results.summary+'\n'),'README summary differs from the measured submissions');
+assert(readme.includes(results.all+'\n'),'README results differ from the measured submissions');
+assert.equal(get('media/build-effort.svg').toString('utf8'),results.chart,'Build effort chart differs from the measured submissions');
 if(exportId){
   // A trailing newline would change the byte count.
   process.stdout.write(formatted);
 }else{
   console.log('Verified '+seen.size+' file checksums and '+main.length+' untimed submissions from '+allowed.size+' models.');
-  console.log('Offline modules, CSV, scores, formatted bytes, bit counts, token totals and time breakdowns match.');
+  console.log('Offline modules, CSV, README tables, effort chart, scores, bytes, bits, token totals and times match.');
 }

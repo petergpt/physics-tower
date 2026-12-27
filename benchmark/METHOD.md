@@ -44,7 +44,9 @@ The frozen v3.0.0 scoring method removes comments, formats the JavaScript with t
 
 Opus 5.6 Max, Fable 5.2 Xhigh and Particle One High resumed their original sessions. All phases belong to one result per run. A stalled test stopped inside Particle One Max and the same session continued. Reported interruptions, retries and phase totals are in [data.json](../data.json).
 
-## Inside the Opus Max run
+## Reading the films
+
+The [Opus film](../media/opus-max.mp4) compares the Max submissions. The [Fable film](../media/fable-high.mp4) compares High. Each uses the same submissions as the results table. The extra collision test in the second film illustrates a shared physics error and carries no points.
 
 - The [draft index](evidence/opus-drafts.csv) lists 105 distinct versions of Opus’s code, including diagnostic variants. Only the final submitted file appears in the results.
 - The [test ledger](evidence/opus-tests.csv) counts 13,056 completed simulations in 327 groups. Each fresh world that produced a result counts once, even if it contained several shots. The first column identifies the build phase, command and report. Running the same test in a fresh world counts again. Rereading a report, an unconfirmed run or a replay for the film does not count.

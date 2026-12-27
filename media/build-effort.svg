@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1112 460" width="1112" height="460" role="img" aria-labelledby="title desc">
+  <title id="title">Code size and build effort from High to Max</title>
+  <desc id="desc">For Opus 5.6, Fable 5.2 and GPT-6.3-Astra, bars start at zero and use one scale per column. Opus spent the most tokens and time at Max and produced the fewest formatted bytes. Fable and Astra both used fewer bytes at Xhigh than at Max.</desc>
+  <rect width="1112" height="460" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#1f302c" style="font-variant-numeric:tabular-nums">
+    <text x="22" y="34" font-weight="700">Model</text>
+    <text x="203" y="34" font-weight="700">Effort</text>
+    <text x="304" y="34" font-weight="700">Formatted bytes</text>
+    <text x="572" y="34" font-weight="700">Output tokens</text>
+    <text x="854" y="34" font-weight="700">Active time</text>
+    <path d="M22 54H1090" stroke="#d7e1dd" stroke-width="1.5"/>
+    <text x="22" y="84" font-weight="700">Claude Opus 5.6</text>
+    <text x="203" y="84" fill="#455952">High</text>
+    <rect x="304" y="70" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="70" width="143.54" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="84" text-anchor="end">7,759</text>
+    <rect x="572" y="70" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="70" width="3.34" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="84" text-anchor="end">56,955</text>
+    <rect x="854" y="70" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="70" width="11.00" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="84" text-anchor="end">1h 40m</text>
+    <text x="203" y="123" fill="#455952">Xhigh</text>
+    <rect x="304" y="109" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="109" width="135.40" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="123" text-anchor="end">7,319</text>
+    <rect x="572" y="109" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="109" width="7.30" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="123" text-anchor="end">124,401</text>
+    <rect x="854" y="109" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="109" width="15.31" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="123" text-anchor="end">2h 19m</text>
+    <text x="203" y="162" fill="#455952">Max</text>
+    <rect x="304" y="148" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="148" width="59.31" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="162" text-anchor="end">3,206</text>
+    <rect x="572" y="148" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="148" width="129.47" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="162" text-anchor="end">2,206,956</text>
+    <rect x="854" y="148" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="148" width="130.70" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="162" text-anchor="end">19h 48m</text>
+    <path d="M22 188H1090" stroke="#d7e1dd" stroke-width="1.5"/>
+    <text x="22" y="218" font-weight="700">Claude Fable 5.2</text>
+    <text x="203" y="218" fill="#455952">High</text>
+    <rect x="304" y="204" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="204" width="86.77" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="218" text-anchor="end">4,690</text>
+    <rect x="572" y="204" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="204" width="18.05" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="218" text-anchor="end">307,716</text>
+    <rect x="854" y="204" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="204" width="14.99" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="218" text-anchor="end">2h 16m</text>
+    <text x="203" y="257" fill="#455952">Xhigh</text>
+    <rect x="304" y="243" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="243" width="85.19" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="257" text-anchor="end">4,605</text>
+    <rect x="572" y="243" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="243" width="38.06" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="257" text-anchor="end">648,747</text>
+    <rect x="854" y="243" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="243" width="38.02" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="257" text-anchor="end">5h 46m</text>
+    <text x="203" y="296" fill="#455952">Max</text>
+    <rect x="304" y="282" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="282" width="92.44" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="296" text-anchor="end">4,997</text>
+    <rect x="572" y="282" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="282" width="59.42" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="296" text-anchor="end">1,012,780</text>
+    <rect x="854" y="282" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="282" width="39.78" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="296" text-anchor="end">6h 02m</text>
+    <path d="M22 322H1090" stroke="#d7e1dd" stroke-width="1.5"/>
+    <text x="22" y="352" font-weight="700">GPT-6.3-Astra</text>
+    <text x="203" y="352" fill="#455952">High</text>
+    <rect x="304" y="338" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="338" width="123.93" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="352" text-anchor="end">6,699</text>
+    <rect x="572" y="338" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="338" width="0.95" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="352" text-anchor="end">16,277</text>
+    <rect x="854" y="338" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="338" width="0.85" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="352" text-anchor="end">7m 46s</text>
+    <text x="203" y="391" fill="#455952">Xhigh</text>
+    <rect x="304" y="377" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="377" width="108.85" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="391" text-anchor="end">5,884</text>
+    <rect x="572" y="377" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="377" width="1.89" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="391" text-anchor="end">32,133</text>
+    <rect x="854" y="377" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="377" width="2.31" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="391" text-anchor="end">21m 00s</text>
+    <text x="203" y="430" fill="#455952">Max</text>
+    <rect x="304" y="416" width="148" height="13" rx="2" fill="#ebefee"/>
+    <rect x="304" y="416" width="112.54" height="13" rx="2" fill="#268364"/>
+    <text x="534" y="430" text-anchor="end">6,083</text>
+    <rect x="572" y="416" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="572" y="416" width="2.74" height="13" rx="2" fill="#386bc1"/>
+    <text x="816" y="430" text-anchor="end">46,761</text>
+    <rect x="854" y="416" width="132" height="13" rx="2" fill="#ebefee"/>
+    <rect x="854" y="416" width="2.11" height="13" rx="2" fill="#b15b25"/>
+    <text x="1088" y="430" text-anchor="end">19m 11s</text>
+  </g>
+</svg>
