@@ -1,0 +1,7 @@
+# Keep the original file bytes on every platform.
+* -text
+viewer/runtime.js linguist-generated=true -diff
+viewer/data.js linguist-generated=true -diff
+viewer/**/vendor/** linguist-vendored=true
+verification/formatter.cjs linguist-vendored=true -diff
+verification/ThirdPartyNotices.txt linguist-vendored=true

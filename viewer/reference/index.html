@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1ea">
+  <title>Topple — a little physics playground</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main id="playground">
+    <div id="viewport" tabindex="0" aria-label="Tower playground. Click a block to shoot. Hold and drag down for a stronger shot. Right-drag to orbit."></div>
+    <header>
+      <div class="brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><div><h1>topple<span>.</span></h1><p>A little physics playground</p></div></div>
+      <div class="reference" title="Reference example using Rapier physics. Not a scored benchmark submission."><span></span> Reference demo</div>
+    </header>
+    <div class="counter" aria-label="Blocks knocked down"><strong id="down">0</strong><span>/ 30 <small>knocked down</small></span></div>
+    <div id="reticle" hidden aria-hidden="true"><svg viewBox="0 0 60 60"><circle class="ring-track" cx="30" cy="30" r="26"/><circle id="charge-ring" cx="30" cy="30" r="26"/></svg><span></span></div>
+    <div id="charge" hidden><span>Power</span><div><i id="charge-fill"></i></div><strong id="charge-label">40%</strong></div>
+    <section class="bottom" aria-label="Play controls">
+      <p id="hint">Click a block to shoot. Pull down for more power.</p>
+      <div class="dock">
+        <button id="demo" class="primary" title="Launch a repeatable demonstration shot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 11 7-11 7Z"/></svg><span>Try a shot</span></button>
+        <button id="slow" aria-pressed="false" title="Toggle quarter-speed slow motion (Space)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6M12 2v3"/></svg><span>Slow motion</span></button>
+        <span class="divider"></span>
+        <button id="reset" title="Rebuild the tower (R)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 6M4 3v6h6"/></svg><span>Rebuild</span></button>
+      </div>
+    </section>
+    <footer><span>Right-drag to orbit · Scroll to zoom</span><span id="shot-count">Ready when you are</span></footer>
+    <div id="loading"><span class="loader"></span><p>Stacking the blocks…</p></div>
+    <p id="error" role="alert" hidden></p>
+    <p id="status" class="sr-only" role="status"></p>
+  </main>
+</body>
+</html>

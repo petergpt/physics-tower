@@ -1,0 +1,3236 @@
+{
+  "title": "Physics Tower",
+  "edition": "Untimed",
+  "complete": true,
+  "models": [
+    {
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "harness": "Claude Code",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "harness": "Claude Code",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "harness": "Codex",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "persistent"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "persistent"
+      ]
+    },
+    {
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "harness": "Claude Code",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "harness": "Claude Code",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "harness": "Codex",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    },
+    {
+      "model": "particle-ai/particle-1",
+      "modelName": "Particle One",
+      "harness": "Pi",
+      "efforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "high",
+        "max"
+      ]
+    },
+    {
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "harness": "Codex",
+      "efforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "supportedEfforts": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ]
+    }
+  ],
+  "method": {
+    "settings": 39,
+    "averageLineLength": "Mean Unicode characters per nonblank formatted line, including indentation. Excludes comments and line breaks. Measured before the 100-byte adjustment.",
+    "scorerVersion": "3.0.0",
+    "scorerSha256": "75dedc603d38b00569bf706b4faa933e446193d691ecbcef083599348db1c5d5",
+    "formatterSha256": "6c574f5dc54b97f4754395921bdca3fcd22b106d6d73a5bb4f68ceb1e2ae6f35",
+    "imageSha256": "48d83570b4dbe3d73434247da2b0e09ca22cb4248541e8f757836b726ace4445",
+    "specSha256": "932cc9d10a494b6bb3b734cc1193b0e60fd7233e388358ac86afe8c6b9222abc",
+    "cohorts": [
+      {
+        "id": "topple-claude-fable-v1",
+        "client": "2.1.282 (Claude Code)",
+        "harness": "Claude Code",
+        "concurrency": 2,
+        "included": 2
+      },
+      {
+        "id": "topple-claude-sonnet-v1",
+        "harness": "Claude Code",
+        "client": "2.1.284 (Claude Code)",
+        "concurrency": 5,
+        "included": 5
+      },
+      {
+        "id": "topple-particle-pi-v1",
+        "harness": "Pi",
+        "client": "0.84.2",
+        "concurrency": 3,
+        "included": 3
+      },
+      {
+        "id": "topple-codex-astra62-early-v1",
+        "harness": "Codex",
+        "client": "codex-cli 0.166.0",
+        "concurrency": 5,
+        "included": 1
+      },
+      {
+        "id": "topple-codex-astra63-v1",
+        "harness": "Codex",
+        "client": "codex-cli 0.174.0",
+        "concurrency": 5,
+        "included": 5
+      },
+      {
+        "id": "topple-codex-astra62-v1",
+        "harness": "Codex",
+        "client": "codex-cli 0.174.0",
+        "concurrency": 5,
+        "included": 4
+      },
+      {
+        "id": "topple-claude-arena-fable-v1",
+        "harness": "Claude Code",
+        "client": "2.1.336 (Claude Code)",
+        "concurrency": 10,
+        "included": 8
+      },
+      {
+        "id": "topple-codex-astra63-persistent-v2",
+        "harness": "Codex",
+        "client": "Codex desktop",
+        "concurrency": 1,
+        "included": 1
+      },
+      {
+        "id": "topple-claude-arena-opus56-v1",
+        "harness": "Claude Code",
+        "client": "2.1.357 (Claude Code)",
+        "concurrency": 5,
+        "included": 5
+      },
+      {
+        "id": "topple-codex-sol62-v1",
+        "harness": "Codex",
+        "client": "codex-cli 0.180.0",
+        "concurrency": 5,
+        "included": 5
+      }
+    ],
+    "eligibleAttempts": 47,
+    "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+    "sharedInputSha256": {
+      "PROMPT.md": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "SPEC.md": "932cc9d10a494b6bb3b734cc1193b0e60fd7233e388358ac86afe8c6b9222abc",
+      "app.mjs": "12b58f6e518772f4eff9a65ece7c0b44f4a6cd256b3ef8454db8f7ea46f9a5f1",
+      "index.html": "b16f571af9d5b9141d44dc17fc85fdc141fc50336d5c80749db483dddadf1d67",
+      "kernel.mjs": "e68db49675e70cb31afbed2910e7a768422265d63c7e9f8afbb7d68cd58ce9df",
+      "reference.png": "48d83570b4dbe3d73434247da2b0e09ca22cb4248541e8f757836b726ace4445",
+      "scene.mjs": "bc3d581a3ff33cb63775dfed76d026a6928d793a315c6ff5178e4904aea4d2b6",
+      "smoke.mjs": "4e5fc74f40abf5622e929a97c862a933565352ecc496359248e5b5926d79413a",
+      "styles.css": "40dc15c85ed5d9794edc0e595149f46230c82562f60d57c94bb97a530166dbd5",
+      "vendor/OrbitControls.js": "b97879c748170baadeb3fb84cea1ffdf4674e283dc06042f34e2acb95a76042c",
+      "vendor/RoundedBoxGeometry.js": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8",
+      "vendor/THREE-LICENSE.txt": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "vendor/three.core.js": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20",
+      "vendor/three.module.js": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+    },
+    "selection": "Completed runs from identified models with no benchmark deadline from the start. The delivered prompt and the supplied PROMPT.md must both match the same untimed prompt. Only the lowest normalized line count per model and effort is included. All metrics and source files come from that same attempt."
+  },
+  "summary": {
+    "completed": 39,
+    "measured": 39,
+    "comparisonRuns": 39,
+    "eligibleAttempts": 47
+  },
+  "rows": [
+    {
+      "id": "claude-opus-5.6-low",
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-opus56-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T18:12:28.213Z",
+      "endedAt": "2026-12-25T18:44:49.434Z",
+      "durationSeconds": 1941.221,
+      "timing": {
+        "elapsedSeconds": 1941.221,
+        "activeSeconds": 1941.221,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 20,
+        "cached_input_tokens": 137484,
+        "cache_write_input_tokens": 117109,
+        "output_tokens": 22396,
+        "reasoning_output_tokens": 11365
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T18:12:28.213Z",
+          "endedAt": "2026-12-25T18:44:49.434Z",
+          "durationSeconds": 1941.221,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 22396,
+          "reasoningTokens": 11365
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 266,
+        "canonicalLoC": 259
+      },
+      "loc": 266,
+      "canonicalLoC": 259,
+      "averageLineLength": 33.20849420849421,
+      "canonicalCharacters": 8601,
+      "canonicalBytes": 8859,
+      "bytes": 9213,
+      "sourceSha256": "bbdb3a7c4696f7a8a1ca0943616bc86e3ce96f6718aa8e3e042c4e8ed9e64cc7",
+      "source": "submissions/claude-opus-5.6/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          22396
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 70872,
+      "sourceBits": 73704,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-opus-5.6-medium",
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-opus56-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T18:12:28.222Z",
+      "endedAt": "2026-12-25T18:35:06.943Z",
+      "durationSeconds": 1358.721,
+      "timing": {
+        "elapsedSeconds": 1358.721,
+        "activeSeconds": 1358.721,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 32,
+        "cached_input_tokens": 403626,
+        "cache_write_input_tokens": 90536,
+        "output_tokens": 26742,
+        "reasoning_output_tokens": 11218
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T18:12:28.222Z",
+          "endedAt": "2026-12-25T18:35:06.943Z",
+          "durationSeconds": 1358.721,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 26742,
+          "reasoningTokens": 11218
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 245,
+        "canonicalLoC": 241
+      },
+      "loc": 245,
+      "canonicalLoC": 241,
+      "averageLineLength": 30.738589211618258,
+      "canonicalCharacters": 7408,
+      "canonicalBytes": 7648,
+      "bytes": 7957,
+      "sourceSha256": "624d07540f109577b06f9cd0f9a2956dc87e8e9f9cb9b4c6e05859c9107895d8",
+      "source": "submissions/claude-opus-5.6/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          26742
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 61184,
+      "sourceBits": 63656,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-opus-5.6-high",
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-opus56-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T18:12:28.221Z",
+      "endedAt": "2026-12-25T19:52:30.117Z",
+      "durationSeconds": 6001.896,
+      "timing": {
+        "elapsedSeconds": 6001.896,
+        "activeSeconds": 6001.896,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 16,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 70,
+        "cached_input_tokens": 1576498,
+        "cache_write_input_tokens": 613526,
+        "output_tokens": 56955,
+        "reasoning_output_tokens": 24627
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T18:12:28.221Z",
+          "endedAt": "2026-12-25T19:52:30.117Z",
+          "durationSeconds": 6001.896,
+          "transportOnly": false,
+          "apiRetryEvents": 16,
+          "outputTokens": 56955,
+          "reasoningTokens": 24627
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 208,
+        "canonicalLoC": 208
+      },
+      "loc": 208,
+      "canonicalLoC": 208,
+      "averageLineLength": 36.30769230769231,
+      "canonicalCharacters": 7552,
+      "canonicalBytes": 7759,
+      "bytes": 7933,
+      "sourceSha256": "27a35c701201a01e2c0d16bb4ff34833bd70aceb7734052cb7b78aedcd683afa",
+      "source": "submissions/claude-opus-5.6/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          61782
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 62072,
+      "sourceBits": 63464,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-opus-5.6-xhigh",
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-opus56-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T18:12:28.226Z",
+      "endedAt": "2026-12-25T20:31:39.002Z",
+      "durationSeconds": 8350.776,
+      "timing": {
+        "elapsedSeconds": 8350.776,
+        "activeSeconds": 8350.776,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 31,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 122,
+        "cached_input_tokens": 5211168,
+        "cache_write_input_tokens": 1816493,
+        "output_tokens": 124401,
+        "reasoning_output_tokens": 66760
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T18:12:28.226Z",
+          "endedAt": "2026-12-25T20:31:39.002Z",
+          "durationSeconds": 8350.776,
+          "transportOnly": false,
+          "apiRetryEvents": 31,
+          "outputTokens": 124401,
+          "reasoningTokens": 66760
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 238,
+        "canonicalLoC": 237
+      },
+      "loc": 238,
+      "canonicalLoC": 237,
+      "averageLineLength": 29.88607594936709,
+      "canonicalCharacters": 7083,
+      "canonicalBytes": 7319,
+      "bytes": 8114,
+      "sourceSha256": "9fb0250053eb77baf2cbd92868e11b2232128424325e3a5b5408109d51c1eb38",
+      "source": "submissions/claude-opus-5.6/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          125023
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 58552,
+      "sourceBits": 64912,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-opus-5.6-max",
+      "model": "claude-opus-5-6",
+      "modelName": "Claude Opus 5.6",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-opus56-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T18:12:28.223Z",
+      "endedAt": "2026-12-26T16:02:26.047Z",
+      "durationSeconds": 78597.824,
+      "timing": {
+        "elapsedSeconds": 78597.824,
+        "activeSeconds": 71289.804,
+        "interruptionSeconds": 7308.02,
+        "apiRetryEvents": 40,
+        "phaseCount": 2,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null,
+        "pausedSeconds": 5406.192
+      },
+      "usage": {
+        "input_tokens": 592,
+        "cached_input_tokens": 44146949,
+        "cache_write_input_tokens": 17980428,
+        "output_tokens": 2206956,
+        "reasoning_output_tokens": 1918567
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T18:12:28.223Z",
+          "endedAt": "2026-12-26T08:35:42.023Z",
+          "durationSeconds": 51793.8,
+          "transportOnly": false,
+          "apiRetryEvents": 34,
+          "outputTokens": 1612227,
+          "reasoningTokens": 1370253
+        },
+        {
+          "startedAt": "2026-12-26T09:07:23.851Z",
+          "endedAt": "2026-12-26T16:02:26.047Z",
+          "durationSeconds": 24902.196,
+          "transportOnly": false,
+          "apiRetryEvents": 6,
+          "outputTokens": 594729,
+          "reasoningTokens": 548314
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": {
+        "kind": "same-session-provider-error-continuation",
+        "pause": {
+          "startedAt": "2026-12-26T13:25:16.367Z",
+          "endedAt": "2026-12-26T14:55:22.559Z",
+          "durationSeconds": 5406.192,
+          "reason": "battery"
+        },
+        "reason": "DNS resolution error"
+      },
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 60,
+        "canonicalLoC": 59
+      },
+      "loc": 60,
+      "canonicalLoC": 59,
+      "averageLineLength": 53.355932203389834,
+      "canonicalCharacters": 3148,
+      "canonicalBytes": 3206,
+      "bytes": 6008,
+      "sourceSha256": "19ab05f0bb1d07c4305dbb256616d8943f70c2516df5d871c5cf3db7685bb9fc",
+      "source": "submissions/claude-opus-5.6/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          1710154,
+          620958
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 25648,
+      "sourceBits": 48064,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.2-low",
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.119Z",
+      "endedAt": "2026-12-09T01:02:08.523Z",
+      "durationSeconds": 1894.404,
+      "timing": {
+        "elapsedSeconds": 1894.404,
+        "activeSeconds": 1894.404,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 102,
+        "cached_input_tokens": 3166372,
+        "cache_write_input_tokens": 121764,
+        "output_tokens": 73261,
+        "reasoning_output_tokens": 38581
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.119Z",
+          "endedAt": "2026-12-09T01:02:08.523Z",
+          "durationSeconds": 1894.404,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 73261,
+          "reasoningTokens": 38581
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 163,
+        "canonicalLoC": 161
+      },
+      "loc": 163,
+      "canonicalLoC": 161,
+      "averageLineLength": 38,
+      "canonicalCharacters": 6118,
+      "canonicalBytes": 6278,
+      "bytes": 6248,
+      "sourceSha256": "39420b1873faded04ebe6a89301885c2ebe0c0c3c1c388c1f963d770212580ee",
+      "source": "submissions/claude-fable-5.2/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          73261
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 50224,
+      "sourceBits": 49984,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.2-medium",
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.112Z",
+      "endedAt": "2026-12-09T01:03:06.674Z",
+      "durationSeconds": 1952.562,
+      "timing": {
+        "elapsedSeconds": 1952.562,
+        "activeSeconds": 1952.562,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 94,
+        "cached_input_tokens": 4321324,
+        "cache_write_input_tokens": 157643,
+        "output_tokens": 101916,
+        "reasoning_output_tokens": 69177
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.112Z",
+          "endedAt": "2026-12-09T01:03:06.674Z",
+          "durationSeconds": 1952.562,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 101916,
+          "reasoningTokens": 69177
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 144,
+        "canonicalLoC": 140
+      },
+      "loc": 144,
+      "canonicalLoC": 140,
+      "averageLineLength": 38.65,
+      "canonicalCharacters": 5411,
+      "canonicalBytes": 5550,
+      "bytes": 5823,
+      "sourceSha256": "8e41dda068b18ba46cf4a6378b1cb5cd45796ea8c7327d6fdc53e5c8e9dcbb9a",
+      "source": "submissions/claude-fable-5.2/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          101916
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 44400,
+      "sourceBits": 46584,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.2-high",
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.171Z",
+      "endedAt": "2026-12-09T02:46:47.881Z",
+      "durationSeconds": 8173.71,
+      "timing": {
+        "elapsedSeconds": 8173.71,
+        "activeSeconds": 8173.71,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 1,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 168,
+        "cached_input_tokens": 14565819,
+        "cache_write_input_tokens": 1173618,
+        "output_tokens": 307716,
+        "reasoning_output_tokens": 242641
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.171Z",
+          "endedAt": "2026-12-09T02:46:47.881Z",
+          "durationSeconds": 8173.71,
+          "transportOnly": false,
+          "apiRetryEvents": 1,
+          "outputTokens": 307716,
+          "reasoningTokens": 242641
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 110,
+        "canonicalLoC": 108
+      },
+      "loc": 110,
+      "canonicalLoC": 108,
+      "averageLineLength": 42.43518518518518,
+      "canonicalCharacters": 4583,
+      "canonicalBytes": 4690,
+      "bytes": 4699,
+      "sourceSha256": "9114d07dee60c18ac4fc45beff1d52e334dd19c7afd6d1f1bf810b9cdcfb4493",
+      "source": "submissions/claude-fable-5.2/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          317516
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 37520,
+      "sourceBits": 37592,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.2-xhigh",
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.122Z",
+      "endedAt": "2026-12-09T07:40:57.306Z",
+      "durationSeconds": 25823.184,
+      "timing": {
+        "elapsedSeconds": 25823.184,
+        "activeSeconds": 20738.743,
+        "interruptionSeconds": 5084.441,
+        "apiRetryEvents": 17,
+        "phaseCount": 3,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 314,
+        "cached_input_tokens": 26395385,
+        "cache_write_input_tokens": 3212860,
+        "output_tokens": 648747,
+        "reasoning_output_tokens": 545715
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.122Z",
+          "endedAt": "2026-12-09T03:12:45.130Z",
+          "durationSeconds": 9731.008,
+          "transportOnly": false,
+          "apiRetryEvents": 8,
+          "outputTokens": 311279,
+          "reasoningTokens": 250964
+        },
+        {
+          "startedAt": "2026-12-09T03:22:20.553Z",
+          "endedAt": "2026-12-09T04:36:49.800Z",
+          "durationSeconds": 4469.247,
+          "transportOnly": true,
+          "apiRetryEvents": 9,
+          "outputTokens": 3,
+          "reasoningTokens": 0
+        },
+        {
+          "startedAt": "2026-12-09T04:37:29.571Z",
+          "endedAt": "2026-12-09T07:40:57.306Z",
+          "durationSeconds": 11007.735,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 337465,
+          "reasoningTokens": 294751
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": {
+        "kind": "same-session-provider-error-continuation",
+        "reason": "Provider error"
+      },
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 103,
+        "canonicalLoC": 102
+      },
+      "loc": 103,
+      "canonicalLoC": 102,
+      "averageLineLength": 44.15686274509804,
+      "canonicalCharacters": 4504,
+      "canonicalBytes": 4605,
+      "bytes": 6430,
+      "sourceSha256": "6d6bf8514aa701690661e6e8988d9a7f422e44f2d34fcd543b465aef256687dd",
+      "source": "submissions/claude-fable-5.2/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          323645,
+          3,
+          337449
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 36840,
+      "sourceBits": 51440,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.2-max",
+      "model": "claude-fable-5-2",
+      "modelName": "Claude Fable 5.2",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.185Z",
+      "endedAt": "2026-12-09T06:32:10.672Z",
+      "durationSeconds": 21696.487,
+      "timing": {
+        "elapsedSeconds": 21696.487,
+        "activeSeconds": 21696.487,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 2,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 502,
+        "cached_input_tokens": 42861693,
+        "cache_write_input_tokens": 3967933,
+        "output_tokens": 1012780,
+        "reasoning_output_tokens": 833320
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.185Z",
+          "endedAt": "2026-12-09T06:32:10.672Z",
+          "durationSeconds": 21696.487,
+          "transportOnly": false,
+          "apiRetryEvents": 2,
+          "outputTokens": 1012780,
+          "reasoningTokens": 833320
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 103,
+        "canonicalLoC": 102
+      },
+      "loc": 103,
+      "canonicalLoC": 102,
+      "averageLineLength": 48,
+      "canonicalCharacters": 4896,
+      "canonicalBytes": 4997,
+      "bytes": 7723,
+      "sourceSha256": "aa58bf49ffd1d6cb68e6c7f8ce438b11d404039efe924486842ce692053442b2",
+      "source": "submissions/claude-fable-5.2/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          1059226
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 39976,
+      "sourceBits": 61784,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-low",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T21:10:24.300Z",
+      "endedAt": "2026-12-08T21:11:53.554Z",
+      "durationSeconds": 89.254,
+      "timing": {
+        "elapsedSeconds": 89.254,
+        "activeSeconds": 89.254,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 143481,
+        "cached_input_tokens": 120325,
+        "cache_write_input_tokens": 23135,
+        "output_tokens": 2945,
+        "reasoning_output_tokens": 129
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T21:10:24.300Z",
+          "endedAt": "2026-12-08T21:11:53.554Z",
+          "durationSeconds": 89.254,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 2945,
+          "reasoningTokens": 129
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 192,
+        "canonicalLoC": 184
+      },
+      "loc": 192,
+      "canonicalLoC": 184,
+      "averageLineLength": 33.94021739130435,
+      "canonicalCharacters": 6245,
+      "canonicalBytes": 6428,
+      "bytes": 5253,
+      "sourceSha256": "36891293e3c3e29b3749dea6dc925daa726b93dec68fde47ac6c6ce68e6843be",
+      "source": "submissions/gpt-6.3-astra/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 51424,
+      "sourceBits": 42024,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-medium",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T21:10:23.886Z",
+      "endedAt": "2026-12-08T21:13:25.993Z",
+      "durationSeconds": 182.107,
+      "timing": {
+        "elapsedSeconds": 182.107,
+        "activeSeconds": 182.107,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 522461,
+        "cached_input_tokens": 486248,
+        "cache_write_input_tokens": 36156,
+        "output_tokens": 6433,
+        "reasoning_output_tokens": 1027
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T21:10:23.886Z",
+          "endedAt": "2026-12-08T21:13:25.993Z",
+          "durationSeconds": 182.107,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 6433,
+          "reasoningTokens": 1027
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 181,
+        "canonicalLoC": 174
+      },
+      "loc": 181,
+      "canonicalLoC": 174,
+      "averageLineLength": 38.55172413793103,
+      "canonicalCharacters": 6708,
+      "canonicalBytes": 6881,
+      "bytes": 6254,
+      "sourceSha256": "c5864ac6e7f5cd8f8d4bd5d0d9929caaa9a2472c61fc20c086d91453f5738457",
+      "source": "submissions/gpt-6.3-astra/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 55048,
+      "sourceBits": 50032,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-high",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T21:10:24.690Z",
+      "endedAt": "2026-12-08T21:18:10.915Z",
+      "durationSeconds": 466.225,
+      "timing": {
+        "elapsedSeconds": 466.225,
+        "activeSeconds": 466.225,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 1765456,
+        "cached_input_tokens": 1705750,
+        "cache_write_input_tokens": 58537,
+        "output_tokens": 16277,
+        "reasoning_output_tokens": 7729
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T21:10:24.690Z",
+          "endedAt": "2026-12-08T21:18:10.915Z",
+          "durationSeconds": 466.225,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 16277,
+          "reasoningTokens": 7729
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 186,
+        "canonicalLoC": 181
+      },
+      "loc": 186,
+      "canonicalLoC": 181,
+      "averageLineLength": 36.01657458563536,
+      "canonicalCharacters": 6519,
+      "canonicalBytes": 6699,
+      "bytes": 6375,
+      "sourceSha256": "e9face114acadd697e880dd31eeccfcc9845644a4d01f5908b793841e07d1068",
+      "source": "submissions/gpt-6.3-astra/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 53592,
+      "sourceBits": 51000,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-xhigh",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T21:10:24.143Z",
+      "endedAt": "2026-12-08T21:31:24.289Z",
+      "durationSeconds": 1260.146,
+      "timing": {
+        "elapsedSeconds": 1260.146,
+        "activeSeconds": 1260.146,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 1,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 4714613,
+        "cached_input_tokens": 4626175,
+        "cache_write_input_tokens": 85289,
+        "output_tokens": 32133,
+        "reasoning_output_tokens": 17981
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T21:10:24.143Z",
+          "endedAt": "2026-12-08T21:31:24.289Z",
+          "durationSeconds": 1260.146,
+          "transportOnly": false,
+          "apiRetryEvents": 1,
+          "outputTokens": 32133,
+          "reasoningTokens": 17981
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 160,
+        "canonicalLoC": 158
+      },
+      "loc": 160,
+      "canonicalLoC": 158,
+      "averageLineLength": 36.24683544303797,
+      "canonicalCharacters": 5727,
+      "canonicalBytes": 5884,
+      "bytes": 5999,
+      "sourceSha256": "23ab6903d54b315ae57ed405c1de355613d713a18fff2bf7c2cedbf5b1dda8ee",
+      "source": "submissions/gpt-6.3-astra/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 47072,
+      "sourceBits": 47992,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-max",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T21:10:24.015Z",
+      "endedAt": "2026-12-08T21:29:34.868Z",
+      "durationSeconds": 1150.853,
+      "timing": {
+        "elapsedSeconds": 1150.853,
+        "activeSeconds": 1150.853,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 1,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 5811309,
+        "cached_input_tokens": 5702901,
+        "cache_write_input_tokens": 106337,
+        "output_tokens": 46761,
+        "reasoning_output_tokens": 29971
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T21:10:24.015Z",
+          "endedAt": "2026-12-08T21:29:34.868Z",
+          "durationSeconds": 1150.853,
+          "transportOnly": false,
+          "apiRetryEvents": 1,
+          "outputTokens": 46761,
+          "reasoningTokens": 29971
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 157,
+        "canonicalLoC": 154
+      },
+      "loc": 157,
+      "canonicalLoC": 154,
+      "averageLineLength": 38.506493506493506,
+      "canonicalCharacters": 5930,
+      "canonicalBytes": 6083,
+      "bytes": 6563,
+      "sourceSha256": "dc54739120c481d01b554ab16b61fd9ea27b7f94dbe2b4764e2a1f2f38cdadcc",
+      "source": "submissions/gpt-6.3-astra/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 48664,
+      "sourceBits": 52504,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.3-astra-persistent",
+      "model": "gpt-6.3-astra",
+      "modelName": "GPT-6.3-Astra",
+      "effort": "persistent",
+      "repetition": 2,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra63-persistent-v2",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T10:00:47.251398+00:00",
+      "endedAt": "2026-12-09T10:53:00.888665+00:00",
+      "durationSeconds": 3133.637,
+      "timing": {
+        "elapsedSeconds": 3133.637,
+        "activeSeconds": 3133.637,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 24871851,
+        "cached_input_tokens": 24658605,
+        "cache_write_input_tokens": 204430,
+        "output_tokens": 97765,
+        "reasoning_output_tokens": 65419
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T10:00:47.251398+00:00",
+          "endedAt": "2026-12-09T10:53:00.888665+00:00",
+          "durationSeconds": 3133.637,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 97765,
+          "reasoningTokens": 65419
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 165,
+        "canonicalLoC": 163
+      },
+      "loc": 165,
+      "canonicalLoC": 163,
+      "averageLineLength": 36.04294478527607,
+      "canonicalCharacters": 5875,
+      "canonicalBytes": 6037,
+      "bytes": 6293,
+      "sourceSha256": "a76f8255161212e75c3cfb05b6ed9c5eb799ad3126a22233eca43ea3ac72df23",
+      "source": "submissions/gpt-6.3-astra/persistent/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 48296,
+      "sourceBits": 50344,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "claude-fable-5.1-low",
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Subscription",
+      "cohort": "topple-claude-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-28T01:35:40.183Z",
+      "endedAt": "2026-09-28T01:44:26.856Z",
+      "durationSeconds": 526.673,
+      "timing": {
+        "elapsedSeconds": 526.673,
+        "activeSeconds": 526.673,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 38,
+        "cached_input_tokens": 520603,
+        "cache_write_input_tokens": 35525,
+        "output_tokens": 17698,
+        "reasoning_output_tokens": 6115
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-28T01:35:40.183Z",
+          "endedAt": "2026-09-28T01:44:26.856Z",
+          "durationSeconds": 526.673,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 17698,
+          "reasoningTokens": 6115
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 186,
+        "canonicalLoC": 177
+      },
+      "loc": 186,
+      "canonicalLoC": 177,
+      "averageLineLength": 33.55367231638418,
+      "canonicalCharacters": 5939,
+      "canonicalBytes": 6115,
+      "bytes": 5694,
+      "sourceSha256": "47763ff889adab44da9f1507a4e553f08c93fbd45eb0307a35a5ff24fd311f5f",
+      "source": "submissions/claude-fable-5.1/low/kernel.mjs",
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 48920,
+      "sourceBits": 45552,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "claude-fable-5.1-medium",
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Subscription",
+      "cohort": "topple-claude-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-28T01:35:40.215Z",
+      "endedAt": "2026-09-28T02:05:17.896Z",
+      "durationSeconds": 1777.681,
+      "timing": {
+        "elapsedSeconds": 1777.681,
+        "activeSeconds": 1777.681,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 128,
+        "cached_input_tokens": 5432955,
+        "cache_write_input_tokens": 133613,
+        "output_tokens": 79258,
+        "reasoning_output_tokens": 42730
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-28T01:35:40.215Z",
+          "endedAt": "2026-09-28T02:05:17.896Z",
+          "durationSeconds": 1777.681,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 79258,
+          "reasoningTokens": 42730
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 170,
+        "canonicalLoC": 159
+      },
+      "loc": 170,
+      "canonicalLoC": 159,
+      "averageLineLength": 39.698113207547166,
+      "canonicalCharacters": 6312,
+      "canonicalBytes": 6470,
+      "bytes": 6644,
+      "sourceSha256": "3a7073a39381e02262f1d8469da79c2c0c3b30444aafea9407db9235295bf812",
+      "source": "submissions/claude-fable-5.1/medium/kernel.mjs",
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 51760,
+      "sourceBits": 53152,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "claude-fable-5.1-high",
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.183Z",
+      "endedAt": "2026-12-09T01:13:20.424Z",
+      "durationSeconds": 2566.241,
+      "timing": {
+        "elapsedSeconds": 2566.241,
+        "activeSeconds": 2566.241,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 134,
+        "cached_input_tokens": 8613197,
+        "cache_write_input_tokens": 250883,
+        "output_tokens": 148398,
+        "reasoning_output_tokens": 92398
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.183Z",
+          "endedAt": "2026-12-09T01:13:20.424Z",
+          "durationSeconds": 2566.241,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 148398,
+          "reasoningTokens": 92398
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 269,
+        "canonicalLoC": 260
+      },
+      "loc": 269,
+      "canonicalLoC": 260,
+      "averageLineLength": 33.58461538461538,
+      "canonicalCharacters": 8732,
+      "canonicalBytes": 8991,
+      "bytes": 6955,
+      "sourceSha256": "f9450beae06282d57aa6d39f69aba6d989e9d71ac5d02207d6892425794825ca",
+      "source": "submissions/claude-fable-5.1/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          148398
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 71928,
+      "sourceBits": 55640,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.1-xhigh",
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.116Z",
+      "endedAt": "2026-12-09T01:54:11.753Z",
+      "durationSeconds": 5017.637,
+      "timing": {
+        "elapsedSeconds": 5017.637,
+        "activeSeconds": 5017.637,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 184,
+        "cached_input_tokens": 18351044,
+        "cache_write_input_tokens": 370771,
+        "output_tokens": 256571,
+        "reasoning_output_tokens": 174995
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.116Z",
+          "endedAt": "2026-12-09T01:54:11.753Z",
+          "durationSeconds": 5017.637,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 256571,
+          "reasoningTokens": 174995
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 192,
+        "canonicalLoC": 189
+      },
+      "loc": 192,
+      "canonicalLoC": 189,
+      "averageLineLength": 37.43386243386244,
+      "canonicalCharacters": 7075,
+      "canonicalBytes": 7263,
+      "bytes": 6923,
+      "sourceSha256": "2a973445113d70fc2d7bbb0321149c2f9c19d35e99b9f8635328f9b8f2c0b7c2",
+      "source": "submissions/claude-fable-5.1/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          256571
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 58104,
+      "sourceBits": 55384,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-fable-5.1-max",
+      "model": "claude-fable-5-1",
+      "modelName": "Claude Fable 5.1",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": "Arena API",
+      "cohort": "topple-claude-arena-fable-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-09T00:30:34.121Z",
+      "endedAt": "2026-12-09T03:57:37.006Z",
+      "durationSeconds": 12422.885,
+      "timing": {
+        "elapsedSeconds": 12422.885,
+        "activeSeconds": 12422.885,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 1,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 320,
+        "cached_input_tokens": 30030380,
+        "cache_write_input_tokens": 1642975,
+        "output_tokens": 602695,
+        "reasoning_output_tokens": 429468
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-09T00:30:34.121Z",
+          "endedAt": "2026-12-09T03:57:37.006Z",
+          "durationSeconds": 12422.885,
+          "transportOnly": false,
+          "apiRetryEvents": 1,
+          "outputTokens": 602695,
+          "reasoningTokens": 429468
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 127,
+        "canonicalLoC": 116
+      },
+      "loc": 127,
+      "canonicalLoC": 116,
+      "averageLineLength": 54.58620689655172,
+      "canonicalCharacters": 6332,
+      "canonicalBytes": 6447,
+      "bytes": 7655,
+      "sourceSha256": "7eb181a092e6ba97c02d34eadb9214684731b4f2f1c5127fbb3456bdca4dbbdf",
+      "source": "submissions/claude-fable-5.1/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          615475
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 51576,
+      "sourceBits": 61240,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-sonnet-5.5-low",
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": null,
+      "cohort": "topple-claude-sonnet-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-29T01:08:02.070Z",
+      "endedAt": "2026-09-29T01:14:07.649Z",
+      "durationSeconds": 365.579,
+      "timing": {
+        "elapsedSeconds": 365.579,
+        "activeSeconds": 365.579,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 18,
+        "cached_input_tokens": 217963,
+        "cache_write_input_tokens": 31247,
+        "output_tokens": 19105,
+        "reasoning_output_tokens": 9581
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-29T01:08:02.070Z",
+          "endedAt": "2026-09-29T01:14:07.649Z",
+          "durationSeconds": 365.579,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 19105,
+          "reasoningTokens": 9581
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 209,
+        "canonicalLoC": 198
+      },
+      "loc": 209,
+      "canonicalLoC": 198,
+      "averageLineLength": 33.54545454545455,
+      "canonicalCharacters": 6642,
+      "canonicalBytes": 6839,
+      "bytes": 6485,
+      "sourceSha256": "c3a4089a6265512199ccb3753b740f23195f797764ccfc352ec78696f88cdd53",
+      "source": "submissions/claude-sonnet-5.5/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          19105
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 54712,
+      "sourceBits": 51880,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-sonnet-5.5-medium",
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": null,
+      "cohort": "topple-claude-sonnet-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-29T01:08:02.115Z",
+      "endedAt": "2026-09-29T01:17:47.808Z",
+      "durationSeconds": 585.693,
+      "timing": {
+        "elapsedSeconds": 585.693,
+        "activeSeconds": 585.693,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 32,
+        "cached_input_tokens": 486637,
+        "cache_write_input_tokens": 38193,
+        "output_tokens": 23479,
+        "reasoning_output_tokens": 14317
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-29T01:08:02.115Z",
+          "endedAt": "2026-09-29T01:17:47.808Z",
+          "durationSeconds": 585.693,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 23479,
+          "reasoningTokens": 14317
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 190,
+        "canonicalLoC": 180
+      },
+      "loc": 190,
+      "canonicalLoC": 180,
+      "averageLineLength": 34.61666666666667,
+      "canonicalCharacters": 6231,
+      "canonicalBytes": 6410,
+      "bytes": 6048,
+      "sourceSha256": "0adb47b52b2a2f64b6f9b97890664c3bb3eed3b04e930e55447f0502ec70c855",
+      "source": "submissions/claude-sonnet-5.5/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          23479
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 51280,
+      "sourceBits": 48384,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-sonnet-5.5-high",
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": null,
+      "cohort": "topple-claude-sonnet-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-29T01:15:51.865Z",
+      "endedAt": "2026-09-29T01:50:25.486Z",
+      "durationSeconds": 2073.621,
+      "timing": {
+        "elapsedSeconds": 2073.621,
+        "activeSeconds": 2073.621,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 140,
+        "cached_input_tokens": 6145020,
+        "cache_write_input_tokens": 137191,
+        "output_tokens": 84571,
+        "reasoning_output_tokens": 52398
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-29T01:15:51.865Z",
+          "endedAt": "2026-09-29T01:50:25.486Z",
+          "durationSeconds": 2073.621,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 84571,
+          "reasoningTokens": 52398
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 175,
+        "canonicalLoC": 167
+      },
+      "loc": 175,
+      "canonicalLoC": 167,
+      "averageLineLength": 34.64670658682635,
+      "canonicalCharacters": 5786,
+      "canonicalBytes": 5952,
+      "bytes": 6000,
+      "sourceSha256": "e0188e04b68d5833eecc1a7ccf77563736dcda42328545067123ccb2a355a754",
+      "source": "submissions/claude-sonnet-5.5/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          84571
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 47616,
+      "sourceBits": 48000,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-sonnet-5.5-xhigh",
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": null,
+      "cohort": "topple-claude-sonnet-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-29T01:15:51.898Z",
+      "endedAt": "2026-09-29T04:40:05.520Z",
+      "durationSeconds": 12253.622,
+      "timing": {
+        "elapsedSeconds": 12253.622,
+        "activeSeconds": 12253.622,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 8,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 362,
+        "cached_input_tokens": 61694510,
+        "cache_write_input_tokens": 561585,
+        "output_tokens": 427835,
+        "reasoning_output_tokens": 304425
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-29T01:15:51.898Z",
+          "endedAt": "2026-09-29T04:40:05.520Z",
+          "durationSeconds": 12253.622,
+          "transportOnly": false,
+          "apiRetryEvents": 8,
+          "outputTokens": 427835,
+          "reasoningTokens": 304425
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 195,
+        "canonicalLoC": 187
+      },
+      "loc": 195,
+      "canonicalLoC": 187,
+      "averageLineLength": 36.283422459893046,
+      "canonicalCharacters": 6785,
+      "canonicalBytes": 6971,
+      "bytes": 6681,
+      "sourceSha256": "b5401265fc56158be4b74f9505027c5e3a5040c97812c6a8bbf01a4b876d70e3",
+      "source": "submissions/claude-sonnet-5.5/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          427835
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 55768,
+      "sourceBits": 53448,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "claude-sonnet-5.5-max",
+      "model": "claude-sonnet-5-5",
+      "modelName": "Claude Sonnet 5.5",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Claude Code",
+      "provider": null,
+      "cohort": "topple-claude-sonnet-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-09-29T01:15:51.828Z",
+      "endedAt": "2026-09-29T03:57:51.320Z",
+      "durationSeconds": 9719.492,
+      "timing": {
+        "elapsedSeconds": 9719.492,
+        "activeSeconds": 9719.492,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 15,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 342,
+        "cached_input_tokens": 63645244,
+        "cache_write_input_tokens": 576942,
+        "output_tokens": 460871,
+        "reasoning_output_tokens": 357367
+      },
+      "phases": [
+        {
+          "startedAt": "2026-09-29T01:15:51.828Z",
+          "endedAt": "2026-09-29T03:57:51.320Z",
+          "durationSeconds": 9719.492,
+          "transportOnly": false,
+          "apiRetryEvents": 15,
+          "outputTokens": 460871,
+          "reasoningTokens": 357367
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 204,
+        "canonicalLoC": 194
+      },
+      "loc": 204,
+      "canonicalLoC": 194,
+      "averageLineLength": 36.75257731958763,
+      "canonicalCharacters": 7130,
+      "canonicalBytes": 7323,
+      "bytes": 8315,
+      "sourceSha256": "e26a2643c38c46a020af41c452db7e060389eea30aeafe4982770c24dfd5a80c",
+      "source": "submissions/claude-sonnet-5.5/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Claude Code",
+        "phaseModelOutputs": [
+          460871
+        ],
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 58584,
+      "sourceBits": 66520,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-astra-low",
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "effort": "low",
+      "repetition": 2,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T23:34:50.954Z",
+      "endedAt": "2026-12-08T23:36:21.187Z",
+      "durationSeconds": 90.233,
+      "timing": {
+        "elapsedSeconds": 90.233,
+        "activeSeconds": 90.233,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 133203,
+        "cached_input_tokens": 111744,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3052,
+        "reasoning_output_tokens": 101
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T23:34:50.954Z",
+          "endedAt": "2026-12-08T23:36:21.187Z",
+          "durationSeconds": 90.233,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 3052,
+          "reasoningTokens": 101
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 215,
+        "canonicalLoC": 209
+      },
+      "loc": 215,
+      "canonicalLoC": 209,
+      "averageLineLength": 35.803827751196174,
+      "canonicalCharacters": 7483,
+      "canonicalBytes": 7691,
+      "bytes": 6334,
+      "sourceSha256": "bbc80ca06e3c5a08a958b7a16003cad2e71b3e869ecce5b8e8c9bcae81468cc3",
+      "source": "submissions/gpt-6.2-astra/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 61528,
+      "sourceBits": 50672,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "gpt-6.2-astra-medium",
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "effort": "medium",
+      "repetition": 2,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T23:34:51.289Z",
+      "endedAt": "2026-12-08T23:37:36.092Z",
+      "durationSeconds": 164.803,
+      "timing": {
+        "elapsedSeconds": 164.803,
+        "activeSeconds": 164.803,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 410921,
+        "cached_input_tokens": 385280,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 5547,
+        "reasoning_output_tokens": 688
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T23:34:51.289Z",
+          "endedAt": "2026-12-08T23:37:36.092Z",
+          "durationSeconds": 164.803,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 5547,
+          "reasoningTokens": 688
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 239,
+        "canonicalLoC": 227
+      },
+      "loc": 239,
+      "canonicalLoC": 227,
+      "averageLineLength": 37.370044052863435,
+      "canonicalCharacters": 8483,
+      "canonicalBytes": 8709,
+      "bytes": 7506,
+      "sourceSha256": "d0d6c12aa4ae2dc6ec190e0a2d55a0d9a2d3e4ef832f54a62cd7c7614a7c67bf",
+      "source": "submissions/gpt-6.2-astra/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 69672,
+      "sourceBits": 60048,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "gpt-6.2-astra-high",
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra62-early-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-10-30T21:41:18.963Z",
+      "endedAt": "2026-10-30T21:55:41.480Z",
+      "durationSeconds": 862.517,
+      "timing": {
+        "elapsedSeconds": 862.517,
+        "activeSeconds": 862.517,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 692857,
+        "cached_input_tokens": 640936,
+        "cache_write_input_tokens": 51861,
+        "output_tokens": 22315,
+        "reasoning_output_tokens": 11336
+      },
+      "phases": [
+        {
+          "startedAt": "2026-10-30T21:41:18.963Z",
+          "endedAt": "2026-10-30T21:55:41.480Z",
+          "durationSeconds": 862.517,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 22315,
+          "reasoningTokens": 11336
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 240,
+        "canonicalLoC": 234
+      },
+      "loc": 240,
+      "canonicalLoC": 234,
+      "averageLineLength": 35.29059829059829,
+      "canonicalCharacters": 8258,
+      "canonicalBytes": 8491,
+      "bytes": 8489,
+      "sourceSha256": "e7093fff18859fb15bb90f12830c4347d5af0790de10804997ccb61589127f6a",
+      "source": "submissions/gpt-6.2-astra/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 67928,
+      "sourceBits": 67912,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "gpt-6.2-astra-xhigh",
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "effort": "xhigh",
+      "repetition": 2,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T23:34:51.459Z",
+      "endedAt": "2026-12-08T23:46:54.673Z",
+      "durationSeconds": 723.214,
+      "timing": {
+        "elapsedSeconds": 723.214,
+        "activeSeconds": 723.214,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 859384,
+        "cached_input_tokens": 824192,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 23851,
+        "reasoning_output_tokens": 16052
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T23:34:51.459Z",
+          "endedAt": "2026-12-08T23:46:54.673Z",
+          "durationSeconds": 723.214,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 23851,
+          "reasoningTokens": 16052
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 208,
+        "canonicalLoC": 199
+      },
+      "loc": 208,
+      "canonicalLoC": 199,
+      "averageLineLength": 33.984924623115575,
+      "canonicalCharacters": 6763,
+      "canonicalBytes": 6961,
+      "bytes": 6461,
+      "sourceSha256": "f9531e55ab97fa65cb0819968a4f494b6dea7e40f504c61cc9271c1ecbf5c46e",
+      "source": "submissions/gpt-6.2-astra/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 55688,
+      "sourceBits": 51688,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "gpt-6.2-astra-max",
+      "model": "gpt-6.2-astra",
+      "modelName": "GPT-6.2-Astra",
+      "effort": "max",
+      "repetition": 2,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-astra62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-08T23:34:51.656Z",
+      "endedAt": "2026-12-09T00:11:11.242Z",
+      "durationSeconds": 2179.586,
+      "timing": {
+        "elapsedSeconds": 2179.586,
+        "activeSeconds": 2179.586,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 4868152,
+        "cached_input_tokens": 4805248,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84186,
+        "reasoning_output_tokens": 65016
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-08T23:34:51.656Z",
+          "endedAt": "2026-12-09T00:11:11.242Z",
+          "durationSeconds": 2179.586,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 84186,
+          "reasoningTokens": 65016
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 230,
+        "canonicalLoC": 224
+      },
+      "loc": 230,
+      "canonicalLoC": 224,
+      "averageLineLength": 37.174107142857146,
+      "canonicalCharacters": 8327,
+      "canonicalBytes": 8550,
+      "bytes": 8760,
+      "sourceSha256": "9e8de73f425618dbda4b58f309d12167e19e53b104c0e85fa8061fdecd97baf0",
+      "source": "submissions/gpt-6.2-astra/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex CLI",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 68400,
+      "sourceBits": 70080,
+      "eligibleAttempts": 2
+    },
+    {
+      "id": "particle-one-low",
+      "model": "particle-ai/particle-1",
+      "modelName": "Particle One",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Pi",
+      "provider": null,
+      "cohort": "topple-particle-pi-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-10-29T10:22:54.394Z",
+      "endedAt": "2026-10-29T11:17:36.092Z",
+      "durationSeconds": 3281.698,
+      "timing": {
+        "elapsedSeconds": 3281.698,
+        "activeSeconds": 3281.698,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": null,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 11598457,
+        "cached_input_tokens": 8918528,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 143586,
+        "reasoning_output_tokens": 91124
+      },
+      "phases": [
+        {
+          "startedAt": "2026-10-29T10:22:54.394Z",
+          "endedAt": "2026-10-29T11:17:36.092Z",
+          "durationSeconds": 3281.698,
+          "transportOnly": false,
+          "apiRetryEvents": null,
+          "outputTokens": 143586,
+          "reasoningTokens": 91124
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 470,
+        "canonicalLoC": 453
+      },
+      "loc": 470,
+      "canonicalLoC": 453,
+      "averageLineLength": 31.496688741721854,
+      "canonicalCharacters": 14268,
+      "canonicalBytes": 14720,
+      "bytes": 11399,
+      "sourceSha256": "b6e8b37618401eda8718350ac11dce3a453c77b0803c45ce1f413bba201e6ae1",
+      "source": "submissions/particle-one/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Pi",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 117760,
+      "sourceBits": 91192,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "particle-one-high",
+      "model": "particle-ai/particle-1",
+      "modelName": "Particle One",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Pi",
+      "provider": null,
+      "cohort": "topple-particle-pi-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-10-29T10:22:54.384Z",
+      "endedAt": "2026-10-29T11:24:20.905Z",
+      "durationSeconds": 3686.521,
+      "timing": {
+        "elapsedSeconds": 3686.521,
+        "activeSeconds": 3203.578,
+        "interruptionSeconds": 482.943,
+        "apiRetryEvents": null,
+        "phaseCount": 2,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 13487075,
+        "cached_input_tokens": 11237376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 166745,
+        "reasoning_output_tokens": 92244
+      },
+      "phases": [
+        {
+          "startedAt": "2026-10-29T10:22:54.384Z",
+          "endedAt": "2026-10-29T10:34:51.685Z",
+          "durationSeconds": 717.301,
+          "transportOnly": false,
+          "apiRetryEvents": null,
+          "outputTokens": 59686,
+          "reasoningTokens": 40849
+        },
+        {
+          "startedAt": "2026-10-29T10:42:54.628Z",
+          "endedAt": "2026-10-29T11:24:20.905Z",
+          "durationSeconds": 2486.277,
+          "transportOnly": false,
+          "apiRetryEvents": null,
+          "outputTokens": 107059,
+          "reasoningTokens": 51395
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": {
+        "kind": "same-session-provider-error-continuation",
+        "reason": "Service interruption"
+      },
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 363,
+        "canonicalLoC": 354
+      },
+      "loc": 363,
+      "canonicalLoC": 354,
+      "averageLineLength": 28.04237288135593,
+      "canonicalCharacters": 9927,
+      "canonicalBytes": 10280,
+      "bytes": 9247,
+      "sourceSha256": "a07ea8d0574e754dfc482e9ea525cd6da6cd90415548c203b48cd5973a059140",
+      "source": "submissions/particle-one/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Pi",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 1
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 82240,
+      "sourceBits": 73976,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "particle-one-max",
+      "model": "particle-ai/particle-1",
+      "modelName": "Particle One",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Pi",
+      "provider": null,
+      "cohort": "topple-particle-pi-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-10-29T10:22:54.396Z",
+      "endedAt": "2026-10-29T11:28:04.363Z",
+      "durationSeconds": 3909.967,
+      "timing": {
+        "elapsedSeconds": 3909.967,
+        "activeSeconds": 3909.967,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": null,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": 660,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 16951538,
+        "cached_input_tokens": 13581568,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179535,
+        "reasoning_output_tokens": 108063
+      },
+      "phases": [
+        {
+          "startedAt": "2026-10-29T10:22:54.396Z",
+          "endedAt": "2026-10-29T11:28:04.363Z",
+          "durationSeconds": 3909.967,
+          "transportOnly": false,
+          "apiRetryEvents": null,
+          "outputTokens": 179535,
+          "reasoningTokens": 108063
+        }
+      ],
+      "comparison": true,
+      "interventions": [
+        {
+          "kind": "terminated-infinite-loop-test"
+        }
+      ],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 468,
+        "canonicalLoC": 458
+      },
+      "loc": 468,
+      "canonicalLoC": 458,
+      "averageLineLength": 29.69650655021834,
+      "canonicalCharacters": 13601,
+      "canonicalBytes": 14058,
+      "bytes": 10107,
+      "sourceSha256": "70cb6b22acc6358bde2299a15e948b9b3e355527b15cb588580fbb1de96367ee",
+      "source": "submissions/particle-one/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Pi",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 1
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 112464,
+      "sourceBits": 80856,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-sol-low",
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "effort": "low",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-sol62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T21:48:03.972Z",
+      "endedAt": "2026-12-25T21:57:10.473Z",
+      "durationSeconds": 546.501,
+      "timing": {
+        "elapsedSeconds": 546.501,
+        "activeSeconds": 546.501,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 1378759,
+        "cached_input_tokens": 1346705,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 13937,
+        "reasoning_output_tokens": 3178
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T21:48:03.972Z",
+          "endedAt": "2026-12-25T21:57:10.473Z",
+          "durationSeconds": 546.501,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 13937,
+          "reasoningTokens": 3178
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 365,
+        "canonicalLoC": 360
+      },
+      "loc": 365,
+      "canonicalLoC": 360,
+      "averageLineLength": 28.716666666666665,
+      "canonicalCharacters": 10338,
+      "canonicalBytes": 10697,
+      "bytes": 10498,
+      "sourceSha256": "fbaf6bd44b2c10ec1287b3112646ba7248eccae8f2ea962fda3855ce377ae95f",
+      "source": "submissions/gpt-6.2-sol/low/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 85576,
+      "sourceBits": 83984,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-sol-medium",
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "effort": "medium",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-sol62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T21:48:03.971Z",
+      "endedAt": "2026-12-25T21:55:51.572Z",
+      "durationSeconds": 467.601,
+      "timing": {
+        "elapsedSeconds": 467.601,
+        "activeSeconds": 467.601,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 982273,
+        "cached_input_tokens": 943520,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 16486,
+        "reasoning_output_tokens": 5301
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T21:48:03.971Z",
+          "endedAt": "2026-12-25T21:55:51.572Z",
+          "durationSeconds": 467.601,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 16486,
+          "reasoningTokens": 5301
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 287,
+        "canonicalLoC": 278
+      },
+      "loc": 287,
+      "canonicalLoC": 278,
+      "averageLineLength": 36.93884892086331,
+      "canonicalCharacters": 10269,
+      "canonicalBytes": 10546,
+      "bytes": 10717,
+      "sourceSha256": "3a9dc7325592f27e5cbbd7bbd684f772a83eec4737d811726bf5a7279d4fd483",
+      "source": "submissions/gpt-6.2-sol/medium/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 84368,
+      "sourceBits": 85736,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-sol-high",
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "effort": "high",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-sol62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T21:48:03.942Z",
+      "endedAt": "2026-12-25T21:57:30.196Z",
+      "durationSeconds": 566.254,
+      "timing": {
+        "elapsedSeconds": 566.254,
+        "activeSeconds": 566.254,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 865212,
+        "cached_input_tokens": 819582,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 22974,
+        "reasoning_output_tokens": 11514
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T21:48:03.942Z",
+          "endedAt": "2026-12-25T21:57:30.196Z",
+          "durationSeconds": 566.254,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 22974,
+          "reasoningTokens": 11514
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 403,
+        "canonicalLoC": 394
+      },
+      "loc": 403,
+      "canonicalLoC": 394,
+      "averageLineLength": 32.34517766497462,
+      "canonicalCharacters": 12744,
+      "canonicalBytes": 13137,
+      "bytes": 13139,
+      "sourceSha256": "010d3ee545aef445f812d5c6acf156b88b487faf88f90aa681fb50abad19011f",
+      "source": "submissions/gpt-6.2-sol/high/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 105096,
+      "sourceBits": 105112,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-sol-xhigh",
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "effort": "xhigh",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-sol62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T21:48:04.172Z",
+      "endedAt": "2026-12-25T21:58:29.211Z",
+      "durationSeconds": 625.039,
+      "timing": {
+        "elapsedSeconds": 625.039,
+        "activeSeconds": 625.039,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 1077202,
+        "cached_input_tokens": 1020610,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 24240,
+        "reasoning_output_tokens": 11198
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T21:48:04.172Z",
+          "endedAt": "2026-12-25T21:58:29.211Z",
+          "durationSeconds": 625.039,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 24240,
+          "reasoningTokens": 11198
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 379,
+        "canonicalLoC": 371
+      },
+      "loc": 379,
+      "canonicalLoC": 371,
+      "averageLineLength": 33.293800539083556,
+      "canonicalCharacters": 12352,
+      "canonicalBytes": 12722,
+      "bytes": 12737,
+      "sourceSha256": "00c95c688b8b9b1fb02f0f5c21c88156848a932634a04d242ffd19993d18213d",
+      "source": "submissions/gpt-6.2-sol/xhigh/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 101776,
+      "sourceBits": 101896,
+      "eligibleAttempts": 1
+    },
+    {
+      "id": "gpt-6.2-sol-max",
+      "model": "gpt-6.2-sol",
+      "modelName": "GPT-6.2-Sol",
+      "effort": "max",
+      "repetition": 1,
+      "harness": "Codex",
+      "provider": null,
+      "cohort": "topple-codex-sol62-v1",
+      "promptVariant": "untimed",
+      "promptFile": "benchmark/PROMPT.md",
+      "promptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "status": "completed",
+      "completionState": "completed",
+      "terminal": true,
+      "available": true,
+      "identityVerified": true,
+      "startedAt": "2026-12-25T21:48:04.163Z",
+      "endedAt": "2026-12-25T22:03:14.046Z",
+      "durationSeconds": 909.883,
+      "timing": {
+        "elapsedSeconds": 909.883,
+        "activeSeconds": 909.883,
+        "interruptionSeconds": 0,
+        "apiRetryEvents": 0,
+        "phaseCount": 1,
+        "stalledToolSecondsEstimate": null,
+        "asOf": null
+      },
+      "usage": {
+        "input_tokens": 1200084,
+        "cached_input_tokens": 1127807,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 40332,
+        "reasoning_output_tokens": 27830
+      },
+      "phases": [
+        {
+          "startedAt": "2026-12-25T21:48:04.163Z",
+          "endedAt": "2026-12-25T22:03:14.046Z",
+          "durationSeconds": 909.883,
+          "transportOnly": false,
+          "apiRetryEvents": 0,
+          "outputTokens": 40332,
+          "reasoningTokens": 27830
+        }
+      ],
+      "comparison": true,
+      "interventions": [],
+      "recovery": null,
+      "metrics": {
+        "status": "measured",
+        "normalizedLoC": 412,
+        "canonicalLoC": 400
+      },
+      "loc": 412,
+      "canonicalLoC": 400,
+      "averageLineLength": 32.4175,
+      "canonicalCharacters": 12967,
+      "canonicalBytes": 13366,
+      "bytes": 13039,
+      "sourceSha256": "1a93c993dd3045321a0da0e60b5078a055f7e125df0225077c0fcc96c10c61dd",
+      "source": "submissions/gpt-6.2-sol/max/kernel.mjs",
+      "usageAudit": {
+        "source": "Codex app-server",
+        "phaseModelOutputs": null,
+        "missingReasoningDetails": 0
+      },
+      "starterPromptSha256": "d994b5566d6ec047ab24b1db55f5a92e5b7aecdcfe03fe19c3846d1aa2a3e22f",
+      "wallBudgetMs": null,
+      "canonicalBits": 106928,
+      "sourceBits": 104312,
+      "eligibleAttempts": 1
+    }
+  ]
+}

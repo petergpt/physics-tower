@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Physics Tower · Lines of Code Comparisons</title><link rel="icon" href="data:,"><link rel="stylesheet" href="viewer/viewer.css"><script defer src="viewer/data.js"></script><script defer src="viewer/runtime.js"></script><script defer src="viewer/offline.js"></script></head>
+<body>
+  <header class="top"><a class="brand" href="index.html">Physics Tower<span class="brand-context"> · Lines of Code</span></a><nav aria-label="View"><button data-view="renders" class="active">Renders</button><button data-view="charts">Charts</button><button data-view="data">Data</button></nav><a class="about-link" href="about.html">About</a><div class="progress"><i></i><span id="progress">Loading…</span></div></header>
+  <main id="renders" class="render-layout">
+    <aside><button id="reference" class="reference-choice" aria-pressed="false">Original reference <span>↗</span></button><div class="side-label">Models <span id="model-count">8</span></div><div id="models"></div></aside>
+    <section class="selected"><div class="selection"><div class="run-heading"><h1 id="model-title">Topple</h1><div id="efforts" class="segments" aria-label="Thinking level"></div></div>
+      <div class="metrics"><div id="loc-metric" title="Normalized authored physics code with a 100-byte width adjustment. Comments and blank lines are excluded."><strong id="loc">—</strong><span>lines of code</span></div><div id="line-length-metric"><strong id="line-length">—</strong><span>avg chars/line</span></div><div id="duration-metric"><strong id="duration">—</strong><span id="duration-label">build time</span></div><div id="tokens-metric" title="Reported for the full build, including reasoning. Tokenization and tool use vary by model."><strong id="tokens">—</strong><span>output tokens</span></div><span id="reference-note" hidden>Rapier reference · not benchmarked</span></div>
+      <div class="run-actions"><div class="run-links"><a id="source" target="_blank" rel="noopener">Source ↗</a><a id="open" target="_blank" rel="noopener">Open ↗</a></div><span id="run-status"></span></div></div>
+      <div class="frame-wrap"><iframe id="demo" title="Interactive model-generated tower physics" sandbox="allow-scripts" allow="fullscreen" hidden></iframe></div>
+    </section>
+  </main>
+  <main id="charts" class="page" hidden>
+    <div class="page-heading chart-heading">
+      <h1 id="chart-title" class="visually-hidden">Lines of code</h1>
+      <div id="chart-metrics" class="segments" role="group" aria-label="Chart metric">
+        <button data-metric="loc" class="active" aria-label="Lines of code">Lines<span class="metric-detail"> of code</span></button>
+        <button data-metric="averageLineLength" aria-label="Avg line length">Avg<span class="metric-detail"> line</span> length</button>
+        <button data-metric="outputTokens" aria-label="Reported output tokens" title="Reported output for each completed build, including reasoning. Tokenization and tool use vary by model."><span class="metric-detail">Output </span><span class="time-unit">tokens</span></button>
+        <button data-metric="durationSeconds" aria-label="Build time" title="Elapsed time. The striped part of a bar marks the interruption."><span class="metric-detail">Build </span><span class="time-unit">time</span></button>
+      </div>
+      <div id="chart-summary" role="group" aria-label="Lowest, median and highest across the visible models"></div>
+      <button id="order-reset" title="Reset order" aria-label="Reset order" hidden>
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M2 6a6 6 0 1 1 .3 4M2 2v4h4"/></svg>
+        <span>Reset order</span>
+      </button>
+      <div id="axis-control">
+        <button id="axis-toggle" aria-expanded="false" aria-controls="axis-panel" title="Adjust the shared axis">Axis</button>
+        <form id="axis-panel" hidden>
+          <label for="axis-max">Axis maximum <span id="axis-unit"></span></label>
+          <div class="axis-fields">
+            <input id="axis-max" type="number" required inputmode="decimal" aria-describedby="axis-help">
+            <button id="axis-auto" type="button">Auto</button>
+            <button type="submit">Apply</button>
+          </div>
+          <p id="axis-help"></p>
+        </form>
+      </div>
+      <button id="model-picker" aria-controls="model-panel" aria-expanded="false" disabled>
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.4">
+          <path d="M1.5 5h4m3 0h6M1.5 11h6m3 0h4"/><circle cx="7" cy="5" r="1.5"/><circle cx="9" cy="11" r="1.5"/>
+        </svg>
+        Models <span id="model-total">All</span>
+        <svg aria-hidden="true" class="chevron" viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="m2.5 4.5 3.5 3.5 3.5-3.5"/></svg>
+      </button>
+    </div>
+    <section id="model-panel" aria-labelledby="model-panel-title" hidden>
+      <div class="picker-actions">
+        <h2 id="model-panel-title">Show on charts</h2>
+        <button id="model-all">Select all</button>
+        <button id="model-clear">Clear</button>
+        <button id="model-done">Done</button>
+      </div>
+      <div id="model-options" role="group" aria-labelledby="model-panel-title"></div>
+    </section>
+    <div id="chart-status" class="visually-hidden" role="status"></div>
+    <div id="order-status" class="visually-hidden" role="status"></div>
+    <div id="chart-grid"></div>
+    <div id="chart-empty" hidden>
+      <h2>No models selected</h2>
+      <button class="button" id="restore-models">Show all models</button>
+    </div>
+  </main>
+  <main id="data" class="page" hidden><div class="page-heading"><h1 id="data-title">Every run</h1><div class="actions"><button id="interruption-filter" class="button" type="button" aria-pressed="false" aria-controls="rows" title="Show runs with an interruption, a retry or a stalled test">Interruptions <span id="interruption-count"></span></button><a class="button" href="data.json" target="_blank">JSON ↗</a><a class="button" href="data.csv" download>Download CSV ↓</a></div></div><div class="table-wrap" tabindex="0" role="region" aria-label="Run measurements"><table><thead><tr><th>Model</th><th>Effort</th><th class="numeric code-column">Lines of code</th><th class="numeric" title="Average characters per canonical line">Chars/line</th><th class="numeric" title="Bytes in the original kernel">Source bytes</th><th class="numeric" title="Bits after canonical formatting, including line breaks">Formatted bits</th><th class="numeric" title="Total build time, including interruptions">Elapsed</th><th class="numeric" title="Time in active sessions, including tools and automatic retries">Active</th><th class="numeric" title="Time between sessions, including failed reconnections">Interrupted</th><th class="numeric" title="Automatic retry events reported by the client">API retries</th><th class="numeric" title="Reported output tokens, including reasoning">Output tokens</th><th class="numeric" title="Reasoning tokens within the output total">Reasoning</th><th>Build status</th><th>Harness</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+    <details class="method"><summary>Method &amp; benchmark inputs</summary>
+      <p>All 39 submissions used the same untimed prompt in the request and in the starter files. Each setting shows the fewest normalized lines achieved. Choose View to play a run and inspect the submitted JavaScript.</p>
+      <div><a href="about.html">Results by model ↗</a><a href="benchmark/METHOD.md">Method ↗</a><a href="benchmark/PROMPT.md">Prompt ↗</a><a href="benchmark/SPEC.md">Specification ↗</a><a href="benchmark/reference.png">Screenshot ↗</a></div>
+    </details>
+  </main>
+  <p id="error" role="alert" hidden></p>
+</body></html>

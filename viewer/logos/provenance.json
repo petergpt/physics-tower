@@ -1,0 +1,24 @@
+{
+  "openai": {
+    "sourceUrl": "https://openai.com/brand/",
+    "asset": "openai.svg",
+    "note": "Unmodified SVG logo markup from official OpenAI response. OpenAI owns this mark.",
+    "sha256": "1162b393a523a4f0b9c8abc728b0eab9014c21bca50eeeafd56740de287f54cd",
+    "retrievedAt": "2026-09-28T02:04:28.262Z"
+  },
+  "claude": {
+    "sourceUrl": "https://claude.com/icon.png",
+    "asset": "claude.png",
+    "note": "Official Claude site icon, unmodified. Anthropic owns this mark.",
+    "sha256": "ce7e8cafe276c4d6820387652d77437772fb2efa7511bff92a4e7664cd2bee51",
+    "retrievedAt": "2026-09-28T02:04:28.262Z"
+  },
+  "particle": {
+    "page": "https://particle.ai/",
+    "sourceUrl": "https://cdn.prod.website-files.com/6ace8efc702b317d7a00de14/6ace8efc702b317d7a00dfa8_FaviconLight.png",
+    "asset": "particle.png",
+    "note": "Unmodified light-background site icon from the Particle AI home page.",
+    "retrievedAt": "2026-12-08T23:38:29.335415+00:00",
+    "sha256": "93838837c087f40e96150398adbdb046c5b365e591da1e73418088721672193a"
+  }
+}
