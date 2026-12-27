@@ -1,0 +1,9 @@
+section,operation,opus_formatted_rows,astra_formatted_rows,opus_lines,astra_lines,saved
+Collision detection,Find the contact points,23–26,33–60,4,29,25
+Collision detection,Find the collision direction,16–22,"13–32, 61",7,21,14
+Contact solver,Update the two bodies,33,82–85,1,4,3
+Contact solver,Calculate the impulse,"27–32, 34–36","62–81, 86–88",10,24,14
+Setup and stepping,Create and remove bodies,37–48,"89–95, 104–117",12,21,9
+Setup and stepping,Move the bodies,"49–55, 58–59","96–103, 118–137, 150–154",9,34,25
+Setup and stepping,Collect and solve contacts,56–57,138–149,2,12,10
+Shared helpers,Share vector operations,1–15,1–12,15,12,-3

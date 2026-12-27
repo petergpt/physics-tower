@@ -91,7 +91,7 @@ function gridLayout(count, width, gap, minWidth) {
 // and round up in increments of about 5–10% of the selected maximum.
 function chartAxis(maximum, metric, requested = null) {
   const unit = metric === 'durationSeconds' ? 60 : 1;
-  const precision = metric === 'loc' || metric === 'outputTokens' ? 1 : 10;
+  const precision = ['loc', 'canonicalBytes', 'outputTokens'].includes(metric) ? 1 : 10;
   const peak = maximum / unit;
   const minimum = Math.max(1, Math.ceil(peak * precision)) / precision;
   const base = 10 ** Math.floor(Math.log10(minimum));
@@ -171,7 +171,7 @@ function displayTime(row){
   const t=row.timing;
   $('duration').textContent=duration(t?.elapsedSeconds??row.durationSeconds);
   $('duration-metric').classList.toggle('long',(t?.elapsedSeconds??row.durationSeconds)>=3600);
-  $('duration-label').textContent=t?.paused?'paused':t?.asOf?'elapsed so far':'build time';
+  $('duration-label').textContent=t?.paused?'paused':t?.asOf?'elapsed so far':'elapsed time';
   $('duration-metric').title=timingDetail(t);
   $('duration').setAttribute('aria-label',timingDetail(t));
 }
@@ -210,8 +210,9 @@ const recoveryNote=r=>r.recovery?.kind==='same-session-provider-error-continuati
 const status=r=>recoveryNote(r)||'Completed';
 const chartMetrics={
   loc:{title:'Lines of code',unit:'lines',format:number,bar:number,axis:number,range:scale=>`0–${number(scale)} lines of code`,describe:value=>value+' normalized lines of code'},
+  canonicalBytes:{title:'Formatted bytes',unit:'bytes',format:number,bar:number,axis:number,range:scale=>'0–'+number(scale)+' formatted bytes',describe:value=>number(value)+' UTF-8 bytes after removing comments and formatting'},
   outputTokens:{title:'Reported output tokens',unit:'tokens',format:compactTokens,bar:compactTokens,axis:compactTokens,range:scale=>`0–${number(scale)} reported output tokens`,describe:value=>number(value)+' reported output tokens'},
-  durationSeconds:{title:'Build time',unit:'minutes',format:value=>(value/60).toFixed(1)+'m',bar:value=>(value/60).toFixed(1)+'m',axis:value=>number(value/60)+'m',range:scale=>`0–${number(scale/60)} minutes`,describe:duration},
+  durationSeconds:{title:'Elapsed time',unit:'minutes',format:value=>(value/60).toFixed(1)+'m',bar:value=>(value/60).toFixed(1)+'m',axis:value=>number(value/60)+'m',range:scale=>`0–${number(scale/60)} minutes`,describe:duration},
   averageLineLength:{title:'Average line length',unit:'chars per line',format:decimal,bar:decimal,axis:number,range:scale=>`0–${number(scale)} chars per line`,describe:value=>decimal(value)+' characters per canonical line'}
 };
 const reference={id:'reference',model:'reference',reference:true,available:true};
@@ -404,8 +405,8 @@ function choose(row,explicit=true){
     b.setAttribute('aria-label',b.title);
     return b;
   }));
-  $('efforts').hidden=!!row.reference;$('loc-metric').hidden=!!row.reference;$('line-length-metric').hidden=!!row.reference;$('duration-metric').hidden=!!row.reference;$('tokens-metric').hidden=!!row.reference;$('reference-note').hidden=!row.reference;
-  $('loc').textContent=number(row.loc);displayTime(row);$('tokens').textContent=compactTokens(row.usage?.output_tokens);
+  $('efforts').hidden=!!row.reference;$('loc-metric').hidden=!!row.reference;$('bytes-metric').hidden=!!row.reference;$('line-length-metric').hidden=!!row.reference;$('duration-metric').hidden=!!row.reference;$('tokens-metric').hidden=!!row.reference;$('reference-note').hidden=!row.reference;
+  $('loc').textContent=number(row.loc);$('formatted-bytes').textContent=number(row.canonicalBytes);displayTime(row);$('tokens').textContent=compactTokens(row.usage?.output_tokens);
   $('line-length').textContent=decimal(row.averageLineLength);$('line-length-metric').title=saved.method.averageLineLength;
   const tokenDetail=row.usage?.output_tokens==null?'Output tokens not reported':number(row.usage.output_tokens)+' output tokens';
   $('tokens').setAttribute('aria-label',tokenDetail);$('tokens-metric').title=tokenDetail+'. Reported for the full build, including reasoning. Tokenization and tool use vary by model.';
@@ -431,9 +432,9 @@ function table(){
     tr.dataset.order=index;
     tr.dataset.id=row.id;
     tr.dataset.comparison=String(row.comparison);
-    const values=[label(row.model),runLabel(row,saved.rows),number(row.loc),decimal(row.averageLineLength),number(row.bytes),number(row.canonicalBits),'','','','',number(row.usage?.output_tokens),number(row.usage?.reasoning_output_tokens),tableStatus(row)];
+    const values=[label(row.model),runLabel(row,saved.rows),number(row.loc),number(row.canonicalBytes),decimal(row.averageLineLength),number(row.bytes),number(row.canonicalBits),'','','','',number(row.usage?.output_tokens),number(row.usage?.reasoning_output_tokens),tableStatus(row)];
     values.forEach((value,i)=>{const td=document.createElement('td');td.textContent=value;if(i>=2&&i<values.length-1)td.className='numeric';if(i===2)td.classList.add('code-column');tr.append(td);});
-    for(const [i,key] of ['elapsed','active','interrupted','retries'].entries())tr.children[6+i].classList.add(key);
+    for(const [i,key] of ['elapsed','active','interrupted','retries'].entries())tr.children[7+i].classList.add(key);
     displayTimeCells(tr,row.timing);
     tr.lastElementChild.title=status(row);
     if(row.interventions?.length)tr.lastElementChild.title='The build finished after a stalled test was stopped.';

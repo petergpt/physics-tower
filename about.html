@@ -4,21 +4,30 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Physics Tower · Results</title><link rel="icon" href="data:,">
 <link rel="stylesheet" href="viewer/pages.css">
+<script defer src="viewer/data.js"></script>
+<script defer src="viewer/results.js"></script>
 </head>
 <body>
 <header><a href="index.html">Physics Tower</a><a href="index.html?tab=charts">Charts</a><a href="index.html?tab=renders">Renders</a><a href="index.html?tab=data">Data</a></header>
 <main>
 <div class="hero">
 <div>
-<h1>How little code can make a tower fall?</h1>
+<h1>How few lines can simulate a falling tower?</h1>
 <p>Eight models wrote the physics for the same 30 blocks. The tower has to stand on its own, respond where the ball hits and settle after the fall.</p>
 <nav><a class="play" href="index.html?tab=renders#claude-opus-5.6-max">Play Opus 5.6 Max ↗</a><a href="index.html?tab=renders#reference">Try the reference ↗</a></nav>
 </div>
 <a href="index.html?tab=renders#claude-opus-5.6-max"><img src="benchmark/reference.png" alt="Play the tower simulation"></a>
 </div>
 <section>
-<h2>39 results with no time limit</h2>
-<p>Each setting shows the fewest normalized lines achieved. Select a number to read the submitted code.</p>
+<div id="results">
+<div class="result-heading">
+<h2>39 untimed results</h2>
+<div id="result-metrics" role="group" aria-label="Compare results by">
+<button type="button" data-key="loc" aria-pressed="true">Lines</button>
+<button type="button" data-key="canonicalBytes" aria-pressed="false">Formatted bytes</button>
+<button type="button" data-key="outputTokens" aria-pressed="false">Output tokens</button>
+</div>
+</div>
 <div class="scroll"><table aria-label="Normalized lines of code by model and effort">
 <thead><tr><th scope="col">Model</th><th scope="col">Low</th><th scope="col">Medium</th><th scope="col">High</th><th scope="col">Xhigh</th><th scope="col">Max</th><th scope="col">Persistent</th></tr></thead>
 <tbody>
@@ -31,7 +40,9 @@
 <tr><th scope="row">Particle One</th><td><a href="source.html#particle-one-low" aria-label="Particle One low, 470 normalized lines">470</a></td><td class="empty" aria-label="No separate submission">—</td><td><a href="source.html#particle-one-high" aria-label="Particle One high, 363 normalized lines">363</a></td><td class="empty" aria-label="No separate submission">—</td><td><a href="source.html#particle-one-max" aria-label="Particle One max, 468 normalized lines">468</a></td><td class="empty" aria-label="No separate submission">—</td></tr>
 <tr><th scope="row">GPT-6.2-Sol</th><td><a href="source.html#gpt-6.2-sol-low" aria-label="GPT-6.2-Sol low, 365 normalized lines">365</a></td><td><a href="source.html#gpt-6.2-sol-medium" aria-label="GPT-6.2-Sol medium, 287 normalized lines">287</a></td><td><a href="source.html#gpt-6.2-sol-high" aria-label="GPT-6.2-Sol high, 403 normalized lines">403</a></td><td><a href="source.html#gpt-6.2-sol-xhigh" aria-label="GPT-6.2-Sol xhigh, 379 normalized lines">379</a></td><td><a href="source.html#gpt-6.2-sol-max" aria-label="GPT-6.2-Sol max, 412 normalized lines">412</a></td><td class="empty" aria-label="No separate submission">—</td></tr>
 </tbody></table></div>
-<p class="key">Particle One maps Medium and Xhigh to High.</p>
+</div>
+<p id="measurement" aria-live="polite">Normalized lines after removing comments and formatting every submission the same way.</p>
+<p class="key">Select a number to read the original submission. Particle One maps Medium and Xhigh to High.</p>
 <details class="brief"><summary>Task summary</summary><p>Implement the physics behind the attached screenshot. Read SPEC.md in full, then implement kernel.mjs only.</p><p>Your objective is a complete, convincing, genuinely simulated implementation using as little authored code as you can. Minimise NORMALIZED authored JavaScript LoC subject to meeting the whole specification.</p><p>There is no time limit.</p></details>
 <nav><a href="index.html?tab=charts">Compare runs ↗</a><a href="data.csv" download>CSV ↓</a><a href="data.json">JSON ↗</a><a href="benchmark/PROMPT.md">Prompt</a><a href="benchmark/SPEC.md">Specification</a><a href="benchmark/METHOD.md">Method</a></nav>
 </section>

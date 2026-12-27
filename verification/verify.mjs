@@ -86,6 +86,13 @@ load.resolve=(name,...args)=>name==='playwright'?formatter:require.resolve(name,
 const mod={exports:{}};
 compileFunction(get('verification/formatter.cjs').toString(),['exports','require','module','__filename','__dirname'],{filename:formatter})(mod.exports,load,mod,formatter,join(root,'verification'));
 const babel=mod.exports;
+const args=process.argv.slice(2);
+const exportId=args[1];
+if(args.length && (args.length!==2 || args[0]!=='--formatted' || !main.some(r=>r.id===exportId))){
+  console.error('Usage: node verification/verify.mjs [--formatted <submission-id>]');
+  process.exit(2);
+}
+let formatted;
 const sources=new Set();
 function check(r){
   assert(seen.has(r.source));assert(!sources.has(r.source));sources.add(r.source);
@@ -107,6 +114,7 @@ function check(r){
   assert.equal(chars,r.canonicalCharacters,r.id+' characters');
   assert.equal(chars/lines.length,r.averageLineLength,r.id+' mean line length');
   assert.equal(Buffer.byteLength(canonical),r.canonicalBytes,r.id+' canonical bytes');
+  if(r.id===exportId) formatted=canonical;
   assert.equal(sha(get(r.promptFile)),r.promptSha256,r.id+' prompt');
 }
 for(const r of main){
@@ -140,5 +148,10 @@ for(const r of main){
   if(r.harness==='Claude Code')assert.equal(r.phases.reduce((n,p)=>n+p.apiRetryEvents,0),time.apiRetryEvents);
 }
 assert.deepEqual(list('submissions').sort(),[...sources].sort());
-console.log('Verified '+seen.size+' file checksums and '+main.length+' untimed submissions from '+allowed.size+' models.');
-console.log('Offline modules, CSV, scores, bit counts, token totals and time breakdowns match.');
+if(exportId){
+  // A trailing newline would change the byte count.
+  process.stdout.write(formatted);
+}else{
+  console.log('Verified '+seen.size+' file checksums and '+main.length+' untimed submissions from '+allowed.size+' models.');
+  console.log('Offline modules, CSV, scores, formatted bytes, bit counts, token totals and time breakdowns match.');
+}

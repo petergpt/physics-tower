@@ -6,7 +6,7 @@ if(reference||r?.available){
   const title=reference?'Original reference':r.modelName+' · '+r.effort[0].toUpperCase()+r.effort.slice(1);
   document.title='Source · '+title;
   $('title').textContent=title;
-  $('metadata').textContent=reference?'Rapier reference · physics.mjs':r.loc+' normalized lines · '+r.bytes.toLocaleString()+' source bytes · '+r.canonicalBits.toLocaleString()+' formatted bits · '+r.source;
+  $('metadata').textContent=reference?'Rapier reference · physics.mjs':r.loc+' normalized lines · '+r.canonicalBytes.toLocaleString()+' formatted bytes · '+r.canonicalBits.toLocaleString()+' formatted bits · '+r.bytes.toLocaleString()+' source bytes · '+r.source;
   $('play').href='index.html?tab=renders#'+id;
   $('download').href=reference?'viewer/reference/physics.mjs':r.source;
   $('download').download=reference?'physics.mjs':'kernel.mjs';

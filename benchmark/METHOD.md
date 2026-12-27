@@ -37,14 +37,27 @@ Client versions, tools, system prompts, numbers of attempts and concurrent workl
 The frozen v3.0.0 scoring method removes comments, formats the JavaScript with the bundled Babel implementation and ignores blank lines. Every nonblank line counts once per 100 UTF-8 bytes or part of 100, including indentation. A line with 101 bytes counts twice. Only the submitted kernel contributes to the score.
 
 - **Average line length** counts Unicode characters including indentation, divided by nonblank formatted lines before the width adjustment. Line breaks are excluded.
-- **Source bytes and bits** describe the original file, including comments and whitespace. **Formatted bytes and bits** describe the canonical text after formatting, including line breaks. Bits equal bytes multiplied by eight.
+- **Formatted bytes** count the UTF-8 bytes in the same comment-free, formatted JavaScript used to score lines. We trim the outer whitespace once, then count every byte, including indentation and internal line breaks. There is no trailing newline. The line width adjustment only affects the line score. It adds no bytes. The CSV uses `canonical_bytes` and the JSON uses `canonicalBytes`.
+- **Source bytes** count the original file with comments and whitespace intact. Multiply either byte count by eight to get its size in bits.
 - **Output tokens** cover the whole build, including reported reasoning. Claude Code uses the terminal usage for each phase, Codex the final cumulative usage and Pi the sum of reported assistant turns. The optional `usageAudit` object retains additional reported counts. Tokenizers and tool accounting vary across clients.
 - **Elapsed seconds** span the first start to the final completion. **Active seconds** include tool work and automatic retries. Recorded interruptions are shown separately. Elapsed time equals active time plus interruptions. A missing retry count means the client did not report it.
 
 Opus 5.6 Max, Fable 5.2 Xhigh and Particle One High resumed their original sessions. All phases belong to one result per run. A stalled test stopped inside Particle One Max and the same session continued. Reported interruptions, retries and phase totals are in [data.json](../data.json).
 
+## Inside the Opus Max run
+
+- The [draft index](evidence/opus-drafts.csv) lists 105 distinct versions of Opus’s code, including diagnostic variants. Only the final submitted file appears in the results.
+- The [test ledger](evidence/opus-tests.csv) counts 13,056 completed simulations in 327 groups. Each fresh world that produced a result counts once, even if it contained several shots. The first column identifies the build phase, command and report. Running the same test in a fresh world counts again. Rereading a report, an unconfirmed run or a replay for the film does not count.
+- The [line breakdown](evidence/opus-astra-lines.csv) maps each operation to one-based rows of the formatted Max submissions. The widths of those rows determine the normalized totals. Opus has 59 formatted rows and one 151-byte row, giving 60 normalized lines. Astra has 154 rows and three over 100 bytes, giving 157 normalized lines.
+
 ## Verification
 
-Run `node verification/verify.mjs` from the repository root with Node.js 22 or newer. It checks files against SHA-256 digests, rebuilds the viewer payloads and CSV in memory, and recomputes measurements from the kernels. The verifier checks the published metadata for consistency. The original conversation logs and private session records are excluded. Compare `prompt_sha256` with `starter_prompt_sha256` in [data.csv](../data.csv) to check that both match the [shared prompt](PROMPT.md) for each result. The 14 input hashes are in `method.sharedInputSha256` in [data.json](../data.json). The same prompt is used for new runs. It explicitly states that there is no time limit. The setup command verifies its hash before creating a working folder.
+Run `node verification/verify.mjs` from the repository root with Node.js 22 or newer. It checks files against SHA-256 digests, rebuilds the viewer payloads and CSV in memory, and recomputes measurements from the kernels. The verifier checks the published metadata for consistency. The original conversation logs and private session records are excluded. Compare `prompt_sha256` with `starter_prompt_sha256` in [data.csv](../data.csv) to check that both match the [shared prompt](PROMPT.md) for each result. The 14 input hashes are in `method.sharedInputSha256` in [data.json](../data.json). The same prompt is used for new runs. It explicitly states that there is no time limit. The setup command verifies its hash before creating a working folder. It creates the supplied inputs, without launching a model. The original prompt names a local Node.js executable. If needed, use your local Node.js path and put the Codex CLI on PATH for the patch helper.
+
+To inspect the exact bytes used for scoring a submission, pass its `id` from the CSV to the verifier. It checks the collection before writing only the formatted kernel to standard output. For example, this command prints `3206` on macOS or Linux.
+
+```sh
+node verification/verify.mjs --formatted claude-opus-5.6-max | wc -c
+```
 
 The [interface check](../viewer/runtime/smoke.mjs) exercises the API and checks that poses remain finite. To try it, copy the contents of [viewer/runtime](../viewer/runtime/) into an empty working directory outside the repository, add one submitted file named `kernel.mjs` and run `node smoke.mjs` there. This step executes the selected code. The comparison measures compactness. No physics-quality score is assigned.
